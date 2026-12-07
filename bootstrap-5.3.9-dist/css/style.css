@@ -1,0 +1,108 @@
+body {
+  background-color: #eef2f7;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cabecalho {
+  background-color: #1d4e89;
+  color: #fff;
+  text-align: center;
+  padding: 26px 15px;
+}
+
+.cabecalho h1 {
+  font-size: 28px;
+  margin: 0;
+  letter-spacing: .5px;
+}
+
+.cabecalho p {
+  margin: 6px 0 0;
+  opacity: .85;
+  font-size: 14px;
+}
+
+.caixa {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .08);
+  height: 100%;
+}
+
+.sobre-caixa {
+  height: auto;
+  min-height: 350px;
+}
+
+.sobre-caixa p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+}
+
+.titulo-secao {
+  font-size: 17px;
+  color: #1d4e89;
+  border-left: 4px solid #1d4e89;
+  padding-left: 10px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.tabela-asas thead th {
+  background: #1d4e89;
+  color: #fff;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.tabela-asas td {
+  font-size: 14px;
+}
+
+.obs {
+  font-size: 12px;
+  color: #777;
+  margin-top: 10px;
+}
+
+.btn-asas {
+  background: #1d4e89;
+  color: #fff;
+  border: none;
+  padding: 10px 35px;
+  font-weight: 600;
+  transition: background-color .2s ease, transform .1s ease;
+  text-decoration: none;
+}
+
+.btn-asas:hover {
+  background: #163a67;
+  color: #fff;
+}
+
+.btn-asas:active {
+  transform: scale(.97);
+}
+
+.aviso {
+  background: #fdf3d6;
+  color: #7a5c00;
+  border: 1px solid #f2dd9c;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 14px;
+}
+
+.rodape {
+  text-align: center;
+  padding: 25px 15px;
+  color: #fff;
+  background-color: #163a67;
+  font-size: 13px;
+  margin-top: auto;
+}
